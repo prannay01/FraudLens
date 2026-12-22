@@ -3,6 +3,7 @@ node_modules/
 out/
 .env*
 .venv/
+.en/
 .deps/
 .packages/
 data/
@@ -16,4 +17,3 @@ mlartifacts/
 next-env.d.ts
 test-results/
 playwright-report/
-.en/

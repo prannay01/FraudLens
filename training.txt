@@ -1,0 +1,7 @@
+-r requirements.txt
+scikit-learn>=1.6,<2
+lightgbm>=4.6,<5
+xgboost>=3,<4
+optuna>=4,<6
+torch>=2.6,<3
+mlflow-skinny>=3,<4

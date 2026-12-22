@@ -1,0 +1,10 @@
+*
+!package*.json
+!app/
+!next.config.mjs
+!tsconfig.json
+!public/
+!model/
+!api.py
+!features.py
+!requirements.txt
